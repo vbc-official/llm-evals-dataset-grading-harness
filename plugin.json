@@ -1,0 +1,17 @@
+{
+  "name": "llm-evals-dataset-grading-harness",
+  "displayName": "Building Automated LLM Evaluation Datasets and Grading Harnesses (Xây dựng bộ dữ liệu đánh giá LLM và khung chấm điểm tự động)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-evals-dataset-grading-harness",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building Automated LLM Evaluation Datasets and Grading Harnesses | Xây dựng bộ dữ liệu đánh giá LLM và khung chấm điểm tự động - Xây dựng hệ thống đánh giá LLM tái lập được gồm bộ dữ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-evals-dataset-grading-harness (Xây dựng bộ dữ liệu đánh giá LLM và khung chấm điểm tự động) to my current task",
+    "Validate inputs and checklist for llm-evals-dataset-grading-harness"
+  ]
+}
